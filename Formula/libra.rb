@@ -1,21 +1,21 @@
 class Libra < Formula
   desc "AI agent-native version control system with Git on-disk compatibility"
   homepage "https://github.com/libra-tools/libra"
-  version "0.30.807"
+  version "0.30.808"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://download.libra.tools/libra/releases/v0.30.807/libra-darwin-arm64",
+    url "https://download.libra.tools/libra/releases/v0.30.808/libra-darwin-arm64",
         using: :nounzip
-    sha256 "532125c1bc5e275f4069f8328dd4db2dbcedf1bdfa35880fd0a7188d9e01626d"
+    sha256 "3650afc721826c0eebe7270970d69b9354f7acb63683ecdcfd33416788d82762"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://download.libra.tools/libra/releases/v0.30.807/libra-linux-amd64",
+    url "https://download.libra.tools/libra/releases/v0.30.808/libra-linux-amd64",
         using: :nounzip
-    sha256 "bbfa686e9985661cd90b7818ef84fdac798d94121cb16b15e1c5ffb07f169ba5"
+    sha256 "08615033697ea25b48537cd50f220f6050c7d6fe9c1e77059f994a3922c60500"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://download.libra.tools/libra/releases/v0.30.807/libra-linux-arm64",
+    url "https://download.libra.tools/libra/releases/v0.30.808/libra-linux-arm64",
         using: :nounzip
-    sha256 "764bdcdb0ac6fc7d67728c4d7d612f6c6a3155febeb16a5b35da229e049b0497"
+    sha256 "e76055cced077572a698741b1c09735e4d037cebcf7dd9a51f57078d49d7badd"
   else
     odie "Libra does not publish a Homebrew binary for this platform yet."
   end
